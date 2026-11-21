@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Raw bulk downloads (retain sample/curated subsets)
+data/raw/*.zip
+data/raw/*.tar.gz
+
+# Local datasets, generated splits, user scans, and application database
+data/raw/
+data/processed/
+data/external_test/
+data/uploads/
+data/*.db
+
+# Streamlit config/cache
+.streamlit/
+
+# Temporary files
+/tmp/
+*.log
+

@@ -1,0 +1,138 @@
+{
+  "model_name": "Convolutional Neural Network (CNN)",
+  "split": "test",
+  "accuracy": 0.3681,
+  "precision_macro": 0.1918,
+  "precision_weighted": 0.1918,
+  "recall_macro": 0.3681,
+  "recall_weighted": 0.3681,
+  "f1_macro": 0.2412,
+  "f1_weighted": 0.2412,
+  "training_time_seconds": 1123.17,
+  "inference_latency_ms": 44.96,
+  "total_test_samples": 144,
+  "confusion_matrix_plot": "/Users/BhanuRathee/Desktop/AGRIVISION-AI/reports/confusion_matrices/convolutional_neural_network_(cnn)_test_confusion_matrix.png",
+  "per_class_report": {
+    "Apple___Apple_scab": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Apple___Black_rot": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 8.0
+    },
+    "Apple___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Corn___Common_rust": {
+      "precision": 0.3,
+      "recall": 0.375,
+      "f1-score": 0.3333333333333333,
+      "support": 8.0
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "Corn___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Potato___Early_blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Potato___Late_blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Potato___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Rice___Brown_Spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Rice___Leaf_Blast": {
+      "precision": 0.4666666666666667,
+      "recall": 0.875,
+      "f1-score": 0.6086956521739131,
+      "support": 8.0
+    },
+    "Rice___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.23333333333333334,
+      "recall": 0.875,
+      "f1-score": 0.3684210526315789,
+      "support": 8.0
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Tomato___healthy": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 8.0
+    },
+    "Wheat___Brown_Rust": {
+      "precision": 0.2857142857142857,
+      "recall": 0.5,
+      "f1-score": 0.36363636363636365,
+      "support": 8.0
+    },
+    "Wheat___Yellow_Rust": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "Wheat___healthy": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 8.0
+    },
+    "accuracy": 0.3680555555555556,
+    "macro avg": {
+      "precision": 0.1917989417989418,
+      "recall": 0.3680555555555556,
+      "f1-score": 0.24115294824676978,
+      "support": 144.0
+    },
+    "weighted avg": {
+      "precision": 0.1917989417989418,
+      "recall": 0.3680555555555556,
+      "f1-score": 0.24115294824676978,
+      "support": 144.0
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "total_images": 810,
+  "classes_count": 18,
+  "crops_count": 6,
+  "splits": {
+    "train": 558,
+    "test": 144,
+    "val": 108
+  },
+  "crops": {
+    "Apple": 135,
+    "Corn": 135,
+    "Potato": 135,
+    "Rice": 135,
+    "Tomato": 135,
+    "Wheat": 135
+  },
+  "healthy_count": 270,
+  "diseased_count": 540,
+  "image_dimension_mode": "224x224",
+  "mean_color_healthy": {
+    "R": 185.01232712703137,
+    "G": 209.2375157224348,
+    "B": 182.35903700455873
+  },
+  "mean_color_diseased": {
+    "R": 190.32515393961404,
+    "G": 201.34056915952144,
+    "B": 182.59488961817365
+  }
+}
